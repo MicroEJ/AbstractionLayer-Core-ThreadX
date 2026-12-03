@@ -11,7 +11,7 @@
  * @file
  * @brief LLMJVM implementation over ThreadX.
  * @author MicroEJ Developer Team
- * @version 1.2.4
+ * @version 1.3.0
  */
 
 // -----------------------------------------------------------------------------

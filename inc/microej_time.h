@@ -11,7 +11,7 @@
  * @file
  * @brief MicroEJ time API definition
  * @author MicroEJ Developer Team
- * @version 1.2.4
+ * @version 1.3.0
  */
 
 /**
